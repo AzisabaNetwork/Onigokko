@@ -1,0 +1,7 @@
+name: Onigokko
+version: '${version}'
+main: net.azisaba.onigokko.Onigokko
+api-version: '1.15'
+commands:
+  onigokko:
+    default: op
